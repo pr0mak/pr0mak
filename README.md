@@ -28,6 +28,10 @@
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
   </a>
+  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg"
+       alt="mongodb" width="40" height="40"/>
+  </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP" target="_blank" rel="noreferrer">
     <img src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png" alt="http" width="40" height="40"/>
   </a>
@@ -46,8 +50,6 @@
   <a href="https://www.wireshark.org/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/wireshark/wireshark-icon.svg" alt="wireshark" width="40" height="40"/>
   </a>
-  <a href=" https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src=" https://www.mongodb.com/" alt="mongoDB" width="40" height="40"/>
-  </a>
+
 
 
