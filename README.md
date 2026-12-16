@@ -46,9 +46,6 @@
   <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="firebase" width="40" height="40"/>
 </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP" target="_blank" rel="noreferrer">
-    <img src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png" alt="http" width="40" height="40"/>
-  </a>
   <a href="https://pubs.opengroup.org/onlinepubs/9699919799/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="posix" width="40" height="40"/>
   </a>
