@@ -64,9 +64,9 @@
   <a href="https://www.wireshark.org/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/wireshark/wireshark-icon.svg" alt="wireshark" width="40" height="40"/>
   </a>
-  a href="https://developer.android.com/studio" target="_blank" rel="noreferrer">
+  <a href="https://developer.android.com/studio" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="androidstudio" width="40" height="40"/>
-</a>
+  </a>
 
 
 
